@@ -1,4 +1,4 @@
-"""One Sentence to Grow AgentQuest.
+"""The One-Sentence Office Joke-Off.
 
 Bounty: "The One-Sentence Office Joke-Off" -- submit exactly one
 sentence: one original joke about office life. The sentence written
